@@ -1,0 +1,38 @@
+# Python environments
+.venv/
+.wheel_test_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build files
+build/
+*.egg-info/
+
+# Keep the built wheel
+!dist/
+dist/*
+!dist/*.whl
+
+# Generated benchmark data
+results/
+!results/
+!results/modeling/
+!results/modeling/experimental_results.csv
+!results/plots/
+!results/plots/*.png
+!results/spark/
+!results/spark/benchmark/
+!results/spark/benchmark/spark_benchmark_results.csv
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Large generated benchmark datasets
+results/
